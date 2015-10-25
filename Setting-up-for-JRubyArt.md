@@ -76,5 +76,5 @@ Next install the all important commando file `k9.xml` put in `.jedit/console/com
 </COMMANDO>
 ```
 
-![Console](http://4.bp.blogspot.com/-SWjvbkSpPeg/Vix4gKS56PI/AAAAAAAAE9A/GllpJ9zrfn0/s1600/commando.png)
+![Console](http://4.bp.blogspot.com/-T-U5jWGSaUg/Vix569iG_MI/AAAAAAAAE9M/cz2Py2P--2w/s1600/commando.png)
 
