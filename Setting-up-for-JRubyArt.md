@@ -15,3 +15,61 @@ The macro `k9.bsh` put in `.jedit/macros` folder `setenv` may not be required so
 // setenv("JRUBY_HOME", "/opt/jruby-9.0.3.0");
 new console.commando.CommandoDialog(view,"commando.k9");
 ```
+The commando file
+```xml
+<?xml version="1.0"?>
+<!DOCTYPE COMMANDO SYSTEM "commando.dtd">
+<!-- Monkstone, 2015-October-25 for JRubyArt-1.0.0+ -->
+<COMMANDO>
+<UI>
+<CAPTION LABEL="Run">
+<FILE_ENTRY LABEL="ruby file" VARNAME="file" EVAL="buffer.getName()"/>
+</CAPTION>
+<CAPTION LABEL="Path to k9">
+<ENTRY LABEL="path" VARNAME="k9path" DEFAULT=""/>
+</CAPTION>
+<CAPTION LABEL="Choose Run/Watch/Create/App/Version">
+<CHOICE LABEL="Select" VARNAME="type" DEFAULT="run" >
+<OPTION  LABEL="run" VALUE="run"/>
+<OPTION LABEL="watch" VALUE="watch"/>
+<OPTION LABEL="version" VALUE="setup"/>
+</CHOICE>
+</CAPTION>
+<CAPTION LABEL="JRuby Opt">
+<TOGGLE LABEL="jruby-complete" VARNAME="jruby" DEFAULT="FALSE"/>
+</CAPTION>
+</UI>
+
+<COMMANDS>
+<COMMAND SHELL="System" CONFIRM="FALSE">
+<!-- cd to working dir -->
+
+	  buf = new StringBuilder("cd ");
+	  buf.append(MiscUtilities.getParentOfPath(buffer.getPath()));
+	  buf.toString();
+	
+</COMMAND>
+<COMMAND SHELL="System" CONFIRM="FALSE">
+
+	  buf = new StringBuilder(k9path);
+	  buf.append("k9 ");
+	  if (jruby){
+	      buf.append("--nojruby ");
+	  }	 
+	  buf.append(type);
+	  buf.append(" "); 
+	  switch(type){
+	  case "run":
+	  case "watch":
+	      buf.append(file);
+	      break;
+	  case "setup":
+              buf.append("check");
+	      break;	  
+	  }
+	  buf.toString();
+	
+</COMMAND>
+</COMMANDS>
+</COMMANDO>
+```
