@@ -75,6 +75,6 @@ Next install the all important commando file `k9.xml` put in `.jedit/console/com
 </COMMANDS>
 </COMMANDO>
 ```
-Here is the commando menu that pops up, you only have to enter path to k9 once (it gets 'remembered' for you), note that you can readily toggle using jruby-complete using the `jruby` checkbox widget which adds the `--nojruby` flag required for some sketches.
+Here is the commando menu that pops up, you only have to enter path to k9 once (it gets 'remembered' for you), note that you can readily toggle using jruby-complete using the `jruby-complete` checkbox widget which adds the `--nojruby` flag required for some sketches.
 ![Console](http://4.bp.blogspot.com/-T-U5jWGSaUg/Vix569iG_MI/AAAAAAAAE9M/cz2Py2P--2w/s1600/commando.png)
 
