@@ -1,6 +1,6 @@
-Lets assume you have installed jEdit, new you will need to install the console plugin (Plugins/Plugin Manager/Install).
+Lets assume you have installed jEdit, new you will need to install the console plugin (Plugins/Plugin Manager/Install). To create a nice button under Macros menu create a macro:-
 
-The macro `k9.bsh` put in `.jedit/macros` folder `setenv` may not be required so comment out `//` to start with, then if required adjust for your OS.
+Put the macro `k9.bsh` in `.jedit/macros` folder `setenv` may not be required so comment out `//` to start with, then if required adjust for your OS (you can choose which jdk to use and or specify GEM_HOME).
 
 ```java
 /**
@@ -17,7 +17,7 @@ The macro `k9.bsh` put in `.jedit/macros` folder `setenv` may not be required so
 // setenv("JRUBY_HOME", "/opt/jruby-9.0.3.0");
 new console.commando.CommandoDialog(view,"commando.k9");
 ```
-The commando file `k9.xml` put in `.jedit/console/commando` folder
+Next install the all important commando file `k9.xml` put in `.jedit/console/commando` folder
 ```xml
 <?xml version="1.0"?>
 <!DOCTYPE COMMANDO SYSTEM "commando.dtd">
@@ -75,3 +75,4 @@ The commando file `k9.xml` put in `.jedit/console/commando` folder
 </COMMANDS>
 </COMMANDO>
 ```
+
